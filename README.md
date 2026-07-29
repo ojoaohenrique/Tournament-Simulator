@@ -2,3 +2,7 @@
  
 simulator tournament
 chaveamento e finais
+html
+js
+css
+react native
